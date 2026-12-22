@@ -5,21 +5,21 @@
 class Itervox < Formula
   desc "Autonomous AI agent daemon that drives Linear issues through Claude/Codex-powered agentic loops."
   homepage "https://github.com/vnovick/itervox"
-  version "0.3.3"
+  version "0.3.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/itervox_darwin_amd64.tar.gz"
-      sha256 "ea70c594e15a078b37b0325d45851d2e0992d07c731f88004ed8a0d38e899fec"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/itervox_darwin_amd64.tar.gz"
+      sha256 "bcc71f14a39e99059426d2b82b7cdaf35cd38f77026a47fee6887a3d641cd76d"
 
       define_method(:install) do
         bin.install "itervox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/itervox_darwin_arm64.tar.gz"
-      sha256 "1f355fca318e623a70112cc9020a8a16b5cb77c73d01a77363bfcc0e2fd1993b"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/itervox_darwin_arm64.tar.gz"
+      sha256 "109d2055d8a1447ef110368d1f9fb4be1a6fdb84736374d5ac8f714aef181468"
 
       define_method(:install) do
         bin.install "itervox"
@@ -29,15 +29,15 @@ class Itervox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/itervox_linux_amd64.tar.gz"
-      sha256 "ab593843b1e95c71f9fdd8760055c8a300f9bc32b3977051a5267e928c4e7f01"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/itervox_linux_amd64.tar.gz"
+      sha256 "8f71d61b90fa726e95b085d13437970dfff0bb148a4a83231f0e6d875f2c351a"
       define_method(:install) do
         bin.install "itervox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/itervox_linux_arm64.tar.gz"
-      sha256 "3c1a2ced9b9dc61fa5758a2ee8324a629353f474d56ec760f80a2788c340452b"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/itervox_linux_arm64.tar.gz"
+      sha256 "12f1ecd4ec125eeb0efe34f8281d95ffa3ad69f146e5ed3251dff9894e40c436"
       define_method(:install) do
         bin.install "itervox"
       end
