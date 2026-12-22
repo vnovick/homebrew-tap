@@ -5,21 +5,21 @@
 class Referee < Formula
   desc "CI referee for coding agents: an agent may change what CI checks, never how CI checks."
   homepage "https://itervox.dev/guides/referee/"
-  version "0.3.3"
+  version "0.3.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/referee_darwin_amd64.tar.gz"
-      sha256 "53fbb390af17cf0d168ac098d19300ca6374522d50030b1b2d6bc10e189b0f65"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/referee_darwin_amd64.tar.gz"
+      sha256 "657671a83ae648704db6542301c1cc86091e2f546bf8be396afc4b9208d897ca"
 
       define_method(:install) do
         bin.install "referee"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/referee_darwin_arm64.tar.gz"
-      sha256 "5db9f0f810b039d939c8d6feb97c63691cc6331d1cfeab54becfe46e9b316a01"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/referee_darwin_arm64.tar.gz"
+      sha256 "a5077fa02941f070d98a2ea8440570bbddce533bf59f961ad8660937d9b795d1"
 
       define_method(:install) do
         bin.install "referee"
@@ -29,15 +29,15 @@ class Referee < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/referee_linux_amd64.tar.gz"
-      sha256 "81718e5be5bfabcc2fdff4ce0e4052371dda3c36df87b70bc4660d581b7d820d"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/referee_linux_amd64.tar.gz"
+      sha256 "8972c89264b96fb8d8167b3a1a655bbb5b3784734f3fac2785af1155fac711ea"
       define_method(:install) do
         bin.install "referee"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vnovick/itervox/releases/download/v0.3.3/referee_linux_arm64.tar.gz"
-      sha256 "0573b6cbc8e00393bafa1edd0542d31fa2ac81427890aaba150da4d46e7fa87f"
+      url "https://github.com/vnovick/itervox/releases/download/v0.3.4/referee_linux_arm64.tar.gz"
+      sha256 "a1e1408b76ef1cbe0d139d257d3224d090ab5415edbdc53ec113357f8df0e0a6"
       define_method(:install) do
         bin.install "referee"
       end
